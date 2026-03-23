@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --matcha: #8CB369;
+  --matcha-light: #A8D08D;
+  --matcha-dark: #6B9650;
+  --black: #0a0a0a;
+  --white: #ffffff;
+  --gray-50: #fafafa;
+  --gray-100: #f5f5f5;
+  --gray-200: #e5e5e5;
+  --gray-300: #d4d4d4;
+  --gray-400: #a3a3a3;
+  --gray-500: #737373;
+  --gray-600: #525252;
+  --gray-700: #404040;
+  --gray-800: #262626;
+  --gray-900: #171717;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--gray-50);
+  color: var(--black);
+}
+
+.btn-matcha {
+  @apply bg-[#8CB369] hover:bg-[#7AA356] text-white font-semibold transition-all duration-300;
+}
+
+.btn-matcha-outline {
+  @apply border-2 border-[#8CB369] text-[#8CB369] hover:bg-[#8CB369] hover:text-white font-semibold transition-all duration-300;
+}
+
+.btn-dark {
+  @apply bg-[#0a0a0a] hover:bg-[#262626] text-white font-semibold transition-all duration-300;
+}
+
+.card-glass {
+  @apply bg-white/80 backdrop-blur-xl border border-gray-200/50 shadow-lg;
+}
+
+.text-matcha {
+  color: var(--matcha);
+}
+
+.bg-matcha {
+  background-color: var(--matcha);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 1.5s ease-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4c4c4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
